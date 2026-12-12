@@ -330,7 +330,7 @@ export default function PhotoUploader({
               className="relative aspect-square rounded-[12px] overflow-hidden border border-[#E8E2D6] bg-white"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <img loading="lazy" decoding="async"
                 src={slot.previewUrl}
                 alt={slot.fileName}
                 className="h-full w-full object-cover"

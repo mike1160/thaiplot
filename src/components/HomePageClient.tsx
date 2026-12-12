@@ -60,7 +60,7 @@ export default function HomePageClient({ listings }: Props) {
       <HomeNavbar />
 
       <section className="relative min-h-[88vh] flex items-end md:items-center justify-center overflow-hidden">
-        <img
+        <img loading="eager" decoding="async"
           src={HERO_PHOTOS.home}
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-[center_35%] animate-hero-drift brightness-[1.08]"
@@ -151,55 +151,6 @@ export default function HomePageClient({ listings }: Props) {
         </div>
       </section>
 
-      <section
-        id="saved-souls"
-        className="w-full border-t-2 border-b-2 border-[#C8973A] bg-[#FAF7F0] overflow-hidden"
-      >
-        <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1.35fr)_minmax(320px,576px)] items-stretch md:min-h-[480px]">
-          <div className="order-1 relative min-h-[320px] md:min-h-[480px] h-full w-full overflow-hidden m-0 p-0">
-            <img
-              src="/dog-wheelchair-small.webp"
-              alt={t('donateSectionTitle')}
-              className="absolute inset-0 h-full w-full object-cover object-center"
-            />
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 z-10"
-              style={{
-                background: `
-                  linear-gradient(to right, transparent 45%, rgba(250,247,240,0.55) 72%, #FAF7F0 100%),
-                  linear-gradient(to top, rgba(250,247,240,0.85) 0%, transparent 16%),
-                  linear-gradient(to bottom, rgba(250,247,240,0.85) 0%, transparent 12%)
-                `,
-              }}
-            />
-          </div>
-          <div className="order-2 flex flex-col justify-center text-center md:text-left px-4 sm:px-6 lg:px-8 py-14 md:py-16 md:pl-10 lg:pl-14 md:pr-[max(1.5rem,calc((100vw-72rem)/2+1.5rem))]">
-            <p className="text-[#C8973A] text-sm md:text-base font-semibold tracking-wide mb-3">
-              {t('donateSectionEyebrow')}
-            </p>
-            <h2
-              className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2744] mb-5 leading-tight"
-              style={{ fontFamily: 'Playfair Display, serif' }}
-            >
-              {t('donateSectionTitle')}
-            </h2>
-            <p className="text-[#5C5247] text-base md:text-lg leading-relaxed mb-8 whitespace-pre-line max-w-xl md:max-w-none mx-auto md:mx-0">
-              {t('donateSectionBody')}
-            </p>
-            <a
-              href="https://www.savedsouls-foundation.org/en/donate"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="tp-btn-accent min-h-[56px] px-8 text-base self-center md:self-start shadow-[0_8px_24px_rgba(200,151,58,0.35)]"
-            >
-              {t('donateSectionCta')}
-            </a>
-            <p className="mt-4 text-sm text-[#5C5247]">{t('donateSectionNote')}</p>
-          </div>
-        </div>
-      </section>
-
       <section className="pb-8 px-4 sm:px-6 lg:px-8 overflow-x-hidden">
         <div className="max-w-3xl mx-auto">
           <h2 className="tp-section-title text-center mb-8 mx-auto max-w-md">
@@ -207,7 +158,7 @@ export default function HomePageClient({ listings }: Props) {
           </h2>
           <div className="border border-[#C8973A]/40 bg-[#FAF7F0] rounded-[12px] overflow-hidden grid grid-cols-1 sm:grid-cols-[220px_minmax(0,1fr)] items-stretch">
             <div className="relative min-h-[220px] sm:min-h-full overflow-hidden">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/thanathip-cropped.jpg"
                 alt={AGENT_NAME}
                 className="absolute inset-0 h-full w-full object-cover"
@@ -248,7 +199,7 @@ export default function HomePageClient({ listings }: Props) {
 
       <section className="px-4 sm:px-6 lg:px-8 pb-10 overflow-x-hidden">
         <div className="relative max-w-5xl mx-auto overflow-hidden rounded-[12px]">
-          <img
+          <img loading="lazy" decoding="async"
             src={HERO_PHOTOS.homeCtaListProperty}
             alt=""
             className="absolute inset-0 h-full w-full object-cover object-center"

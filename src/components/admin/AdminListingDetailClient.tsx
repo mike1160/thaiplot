@@ -326,7 +326,7 @@ export default function AdminListingDetailClient({
             >
               {photos.map((src) => (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img
+                <img loading="lazy" decoding="async"
                   key={src}
                   src={src}
                   alt=""

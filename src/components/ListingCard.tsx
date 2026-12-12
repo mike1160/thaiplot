@@ -199,9 +199,9 @@ export default function ListingCard({ listing, contactHref }: ListingCardProps) 
           className="relative block w-full h-[220px] bg-[#E8E2D6] cursor-zoom-in"
           aria-label="Open photo gallery"
         >
-          <img
+          <img loading="lazy" decoding="async"
             src={mainPhoto}
-            alt=""
+            alt={`${listing.property_type || "Property"} — ${listing.location || listing.region || "Thailand"}`}
             className="absolute inset-0 w-full h-full object-cover rounded-t-[12px]"
           />
           <div className="absolute top-3 left-3 flex flex-wrap gap-2">
@@ -231,7 +231,7 @@ export default function ListingCard({ listing, contactHref }: ListingCardProps) 
                 }`}
                 aria-label={`Show photo ${index + 1}`}
               >
-                <img src={photo} alt="" className="h-full w-full object-cover" />
+                <img loading="lazy" decoding="async" src={photo} alt="" className="h-full w-full object-cover" />
               </button>
             ))}
           </div>
@@ -445,7 +445,7 @@ export default function ListingCard({ listing, contactHref }: ListingCardProps) 
             </button>
           ) : null}
 
-          <img
+          <img loading="lazy" decoding="async"
             src={mainPhoto}
             alt=""
             className="max-h-[85vh] max-w-[90vw] object-contain"

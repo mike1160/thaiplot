@@ -73,7 +73,7 @@ export default function SearchFilterBar({ value, onChange, onSearch, className =
             >
               {PROPERTY_TYPES.map((type) => (
                 <option key={type} value={type}>
-                  {type === 'All' ? t('filterAllTypes') : type}
+                  {type === 'All' ? t('filterAllTypes') : t(`type${type}` as 'typeLand')}
                 </option>
               ))}
             </select>

@@ -161,9 +161,7 @@ export async function fetchThailandWeather(): Promise<WeatherCity[]> {
     })
   )
 
-  return results
-    .filter((r): r is PromiseFulfilledResult<WeatherCity> => r.status === 'fulfilled')
-    .map((r) => r.value)
+  return results.flatMap((r): WeatherCity[] => (r.status === 'fulfilled' ? [r.value] : []))
 }
 
 function parsePriceNumber(price: string | null | undefined): number | null {
@@ -194,7 +192,7 @@ export function computeMarketStats(listings: PublicListing[]): MarketStats {
   }
   let topRegion: string | null = null
   let topCount = 0
-  for (const [region, count] of regionCounts) {
+  for (const [region, count] of Array.from(regionCounts)) {
     if (count > topCount) {
       topRegion = region
       topCount = count

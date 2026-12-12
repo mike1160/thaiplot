@@ -22,14 +22,12 @@ export type ListingCategory = (typeof LISTING_CATEGORIES)[number]
 export const CATEGORY_FILTERS = [
   { value: 'All', labelKey: 'catAll' as const },
   { value: 'Land & Property', labelKey: 'catLandProperty' as const },
-  { value: 'Vehicle', labelKey: 'catVehicles' as const },
-  { value: 'Boat', labelKey: 'catBoats' as const },
-  { value: 'Business', labelKey: 'catBusinesses' as const },
   { value: 'Other', labelKey: 'catOther' as const },
 ] as const
 
 export const FILTER_REGIONS = [
   'All',
+  'Hua Hin',
   'Pranburi',
   'Cha-am',
   'Prachuap Khiri Khan',

@@ -75,7 +75,7 @@ export function TitleVerifyCta({ className = '' }: { className?: string }) {
 
   return (
     <div className={`relative overflow-hidden rounded-[12px] ${className}`}>
-      <img
+      <img loading="lazy" decoding="async"
         src={HERO_PHOTOS.homeCtaVerifyTitle}
         alt=""
         className="absolute inset-0 h-full w-full object-cover object-center"

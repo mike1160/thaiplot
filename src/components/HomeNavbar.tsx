@@ -7,8 +7,6 @@ import { useScrolledHeader } from '@/hooks/useScrolledHeader'
 import LanguageSwitcher from './LanguageSwitcher'
 import PortalAccountLink from './PortalAccountLink'
 import BrandHomeLink from '@/components/BrandHomeLink'
-import WaiairNavPill from '@/components/WaiairNavPill'
-import NewsNavPill from '@/components/NewsNavPill'
 import { GUIDE_LINKS, isExternalGuideLink, resolveExternalGuideHref } from '@/content/guide-links'
 
 const HEADER_HEIGHT_CLASS = 'h-14 sm:h-16'
@@ -83,26 +81,12 @@ export default function HomeNavbar() {
 
           {/* Right cluster — same order as other pages: Guide, language, (menu) */}
           <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0 ml-auto lg:ml-0">
-            <div className="hidden md:flex flex-col items-end leading-tight mr-1">
-              <a
-                href="https://allesis.nl"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[10px] text-[#5C5247] hover:text-[#C8973A] transition-colors"
-              >
-                {t('webdesignBy')}
-              </a>
-              <span className="text-[9px] text-[#5C5247]">{t('webdesignTag')}</span>
-            </div>
 
             <div className="hidden sm:block">
               <PortalAccountLink solid />
             </div>
 
             <LanguageSwitcher compact variant="solid" className="flex-shrink-0" />
-
-            <NewsNavPill />
-            <WaiairNavPill />
 
             <div ref={guideRef} className="relative">
               <button

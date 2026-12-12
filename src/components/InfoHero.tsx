@@ -29,7 +29,7 @@ export default function InfoHero({
     >
       {image ? (
         <>
-          <img
+          <img loading="eager" decoding="async"
             src={image}
             alt={imageAlt}
             className="absolute inset-0 h-full w-full object-cover object-center animate-hero-drift brightness-[1.08]"

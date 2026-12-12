@@ -55,27 +55,27 @@ export default async function PaperworkThailandPage({ params }: Props) {
         section('overview'),
         section('reality'),
         section('redChanote', {
-          image: '/paperwork/paperwork-red-chanote.png',
+          image: '/paperwork/paperwork-red-chanote.jpg',
           altKey: 'visuals.redChanoteAlt',
           captionKey: 'visuals.redChanoteCaption',
         }),
         section('blueBook', {
-          image: '/paperwork/paperwork-blue-book.png',
+          image: '/paperwork/paperwork-blue-book.jpg',
           altKey: 'visuals.blueBookAlt',
           captionKey: 'visuals.blueBookCaption',
         }),
         section('yellowBook', {
-          image: '/paperwork/paperwork-yellow-book.png',
+          image: '/paperwork/paperwork-yellow-book.jpg',
           altKey: 'visuals.yellowBookAlt',
           captionKey: 'visuals.yellowBookCaption',
         }),
         section('pinkId', {
-          image: '/paperwork/paperwork-pink-id.png',
+          image: '/paperwork/paperwork-pink-id.jpg',
           altKey: 'visuals.pinkIdAlt',
           captionKey: 'visuals.pinkIdCaption',
         }),
         section('drivingWhere', {
-          image: '/paperwork/paperwork-driving-licence.png',
+          image: '/paperwork/paperwork-driving-licence.jpg',
           altKey: 'visuals.drivingAlt',
           captionKey: 'visuals.drivingCaption',
         }),

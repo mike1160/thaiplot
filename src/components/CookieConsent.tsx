@@ -43,17 +43,17 @@ export default function CookieConsent() {
       aria-label={t('title')}
       data-cookie-consent="true"
     >
-      <div className="flex flex-col sm:flex-row w-full min-h-[120px] shadow-[0_-8px_32px_rgba(26,39,68,0.18)] overflow-hidden">
-        <div className="relative w-full sm:w-[30%] h-24 sm:h-auto sm:min-h-[120px] flex-shrink-0">
+      <div className="flex flex-col sm:flex-row w-full sm:min-h-[120px] shadow-[0_-8px_32px_rgba(26,39,68,0.18)] overflow-hidden">
+        <div className="relative hidden sm:block w-full sm:w-[30%] h-24 sm:h-auto sm:min-h-[120px] flex-shrink-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hero.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/hero.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
         </div>
-        <div className="flex-1 bg-[#FAF7F0] px-5 py-5 sm:px-8 sm:py-6 flex flex-col justify-center">
+        <div className="flex-1 bg-[#FAF7F0] px-5 py-4 sm:px-8 sm:py-6 flex flex-col justify-center">
           <p className="text-[#C8973A] text-[11px] uppercase tracking-[0.2em] font-medium mb-2">
             🍪 {t('title')}
           </p>
           <p className="text-[#1A2744] text-sm leading-relaxed max-w-2xl mb-3">{t('text')}</p>
-          <div className="mb-4 max-w-2xl">
+          <div className="hidden sm:block mb-4 max-w-2xl">
             <p className="text-[11px] uppercase tracking-wide text-[#5C5247] font-medium mb-1.5">
               {t('categoriesLabel')}
             </p>

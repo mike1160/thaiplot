@@ -57,7 +57,7 @@ export function ThimGuideClient() {
               className="flex-shrink-0 rounded-[22%] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C8973A] focus-visible:ring-offset-2"
               title={t('officialSiteLink')}
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src="/thim-app.png"
                 alt={t('imageAlt')}
                 className="h-24 w-24 rounded-[22%] object-cover shadow-[0_8px_28px_rgba(26,39,68,0.18)] transition-transform hover:scale-[1.03] sm:h-28 sm:w-28"
@@ -83,7 +83,7 @@ export function ThimGuideClient() {
           </div>
 
           <figure className="mx-auto w-full max-w-[260px] sm:max-w-[300px]">
-            <img
+            <img loading="lazy" decoding="async"
               src="/THIM-APP-2.png"
               alt={t('imageAlt2')}
               className="w-full rounded-[12px] object-cover shadow-[0_12px_40px_rgba(26,39,68,0.16)]"
