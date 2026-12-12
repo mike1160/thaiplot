@@ -1,7 +1,7 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Link, useRouter } from '@/i18n/navigation'
 import HomeNavbar from '@/components/HomeNavbar'
 import ListingCard from '@/components/ListingCard'
@@ -12,6 +12,24 @@ import DisclaimerFooter from '@/components/DisclaimerFooter'
 import { TitleVerifyCta } from '@/components/ThaiDataCard'
 import { AGENT_NAME, AGENT_PHONE_DISPLAY } from '@/lib/contact'
 import { HERO_PHOTOS } from '@/lib/hero-photos'
+
+const DATA_TEASER = {
+  en: {
+    title: 'Hua Hin in numbers',
+    prices: { eyebrow: 'Live data', title: 'Land prices per rai by area', body: 'Median, lowest and highest asking price per rai — Soi 112, Soi 105, Black Mountain, Pranburi.', cta: 'Open the price index' },
+    plan: { eyebrow: 'Development plan', title: '7 ways to use 4 rai 2 ngan on Soi 112', body: 'Private estate, villa plots, boutique pool villas, rentals, wellness — with worked numbers.', cta: 'See the plans' },
+  },
+  nl: {
+    title: 'Hua Hin in cijfers',
+    prices: { eyebrow: 'Live data', title: 'Grondprijzen per rai per gebied', body: 'Mediaan, laagste en hoogste vraagprijs per rai — Soi 112, Soi 105, Black Mountain, Pranburi.', cta: 'Open de prijsindex' },
+    plan: { eyebrow: 'Ontwikkelplan', title: '7 manieren om 4 rai 2 ngan aan Soi 112 te gebruiken', body: 'Eigen landgoed, villakavels, boutique-poolvilla\'s, verhuur, wellness — met rekenvoorbeelden.', cta: 'Bekijk de plannen' },
+  },
+  de: {
+    title: 'Hua Hin in Zahlen',
+    prices: { eyebrow: 'Live-Daten', title: 'Grundstückspreise pro Rai nach Gebiet', body: 'Median, niedrigster und höchster Angebotspreis pro Rai — Soi 112, Soi 105, Black Mountain, Pranburi.', cta: 'Zum Preisindex' },
+    plan: { eyebrow: 'Entwicklungsplan', title: '7 Nutzungen für 4 Rai 2 Ngan an der Soi 112', body: 'Privatanwesen, Villengrundstücke, Boutique-Poolvillen, Vermietung, Wellness — mit Rechenbeispielen.', cta: 'Pläne ansehen' },
+  },
+} as const
 import type { PublicListing } from '@/lib/listings'
 import {
   DEFAULT_FILTERS,
@@ -44,6 +62,8 @@ export default function HomePageClient({ listings }: Props) {
   const t = useTranslations('homepage')
   const tn = useTranslations('navigation')
   const router = useRouter()
+  const locale = useLocale()
+  const dt = DATA_TEASER[(locale in DATA_TEASER ? locale : 'en') as keyof typeof DATA_TEASER]
   const [filters, setFilters] = useState<ListingFiltersState>(DEFAULT_FILTERS)
 
   // Homepage: show up to 50 listings in featured → Thanathip → newest-others order
@@ -148,6 +168,37 @@ export default function HomePageClient({ listings }: Props) {
               </div>
             </>
           )}
+        </div>
+      </section>
+
+      <section className="pb-14 px-4 sm:px-6 lg:px-8 overflow-x-hidden">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="tp-section-title text-center mb-8 mx-auto max-w-md">{dt.title}</h2>
+          <div className="grid md:grid-cols-2 gap-5">
+            {[
+              { ...dt.prices, href: '/hua-hin-land-prices', icon: '📈' },
+              { ...dt.plan, href: '/hua-hin-soi-112-land-development-plan', icon: '🏡' },
+            ].map((c) => (
+              <Link
+                key={c.href}
+                href={c.href}
+                className="group relative overflow-hidden rounded-2xl bg-[#1A2744] p-7 text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_50px_rgba(26,39,68,0.35)]"
+              >
+                <span aria-hidden className="absolute -right-6 -top-6 text-[110px] opacity-10 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
+                  {c.icon}
+                </span>
+                <p className="text-[11px] uppercase tracking-[0.18em] font-semibold text-[#E2B866]">{c.eyebrow}</p>
+                <h3 className="mt-2 text-xl md:text-2xl font-bold leading-snug" style={{ fontFamily: 'Playfair Display, serif' }}>
+                  {c.title}
+                </h3>
+                <p className="mt-3 text-sm text-white/70 leading-relaxed">{c.body}</p>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#E2B866]">
+                  {c.cta}
+                  <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

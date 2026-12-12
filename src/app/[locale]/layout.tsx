@@ -6,6 +6,14 @@ import LegalFooterBar from '@/components/LegalFooterBar'
 import CookieConsent from '@/components/CookieConsent'
 import ConsentAnalytics from '@/components/ConsentAnalytics'
 import ExitIntentPopup from '@/components/ExitIntentPopup'
+import SiteMotion from '@/components/SiteMotion'
+import SlideInCta from '@/components/SlideInCta'
+
+const SLIDE_IN: Record<string, { eyebrow: string; title: string; cta: string; close: string }> = {
+  en: { eyebrow: 'Hua Hin land prices', title: 'What does a rai cost in Hua Hin? Live price index by area', cta: 'See prices', close: 'Close' },
+  nl: { eyebrow: 'Grondprijzen Hua Hin', title: 'Wat kost een rai in Hua Hin? Live prijsindex per gebied', cta: 'Bekijk prijzen', close: 'Sluiten' },
+  de: { eyebrow: 'Grundstückspreise Hua Hin', title: 'Was kostet ein Rai in Hua Hin? Live-Preisindex nach Gebiet', cta: 'Preise ansehen', close: 'Schließen' },
+}
 import HtmlLang from '@/components/HtmlLang'
 import { routing } from '@/i18n/routing'
 import { hreflangLanguages, localizedPath, SITE_URL } from '@/lib/seo'
@@ -85,6 +93,17 @@ export default async function LocaleLayout({ children, params }: Props) {
       <CookieConsent />
       <ConsentAnalytics />
       <ExitIntentPopup locale={locale} />
+      <SiteMotion />
+      <SlideInCta
+        storageKey="tp-prices-slidein"
+        eyebrow={(SLIDE_IN[locale] ?? SLIDE_IN.en).eyebrow}
+        title={(SLIDE_IN[locale] ?? SLIDE_IN.en).title}
+        cta={(SLIDE_IN[locale] ?? SLIDE_IN.en).cta}
+        closeLabel={(SLIDE_IN[locale] ?? SLIDE_IN.en).close}
+        href={locale === 'en' ? '/hua-hin-land-prices' : `/${locale}/hua-hin-land-prices`}
+        paths={['', '/listings', '/hua-hin', '/pranburi', '/black-mountain'].map((p) => (locale === 'en' ? p || '/' : `/${locale}${p}`))}
+        threshold={0.5}
+      />
     </NextIntlClientProvider>
   )
 }

@@ -10,8 +10,6 @@ const STORAGE_SUBMITTED = 'exitIntentSubmitted'
 
 /** Wait before exit-intent / timed popup can fire — avoid interrupting early browsing. */
 const MIN_DWELL_MS = 25_000
-/** Mobile fallback when there is no mouse leave signal. */
-const MOBILE_DELAY_MS = 35_000
 
 const REGIONS = [
   'Any',
@@ -106,12 +104,11 @@ export default function ExitIntentPopup({ locale: localeProp }: ExitIntentPopupP
       armed = true
     }, MIN_DWELL_MS)
 
+    // Desktop exit-intent only: a timed full-screen popup on phones is an intrusive
+    // interstitial (Google ranking penalty). Mobile gets the small SlideInCta instead.
     if (isMobileDevice()) {
-      const timer = window.setTimeout(show, MOBILE_DELAY_MS)
-      return () => {
-        window.clearTimeout(armTimer)
-        window.clearTimeout(timer)
-      }
+      window.clearTimeout(armTimer)
+      return
     }
 
     const onMouseOut = (e: MouseEvent) => {
