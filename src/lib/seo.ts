@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { routing } from '@/i18n/routing'
+import { indexableLocales, robotsFor } from '@/lib/indexing'
 
 export const SITE_URL = 'https://www.thaiplot.com'
 
@@ -50,6 +51,17 @@ export function localizedPath(locale: string, path: string): string {
   return clean ? `${SITE_URL}/${locale}${clean}` : `${SITE_URL}/${locale}`
 }
 
+/**
+ * hreflang map with only the locale versions that may be indexed (see lib/indexing),
+ * plus x-default → English.
+ */
+export function hreflangLanguages(path: string, namespaces: string[] | null = []): Record<string, string> {
+  const languages: Record<string, string> = {}
+  for (const loc of indexableLocales(namespaces)) languages[loc] = localizedPath(loc, path)
+  languages['x-default'] = localizedPath(routing.defaultLocale, path)
+  return languages
+}
+
 /** Make image URLs absolute for Open Graph / Twitter cards. */
 export function absoluteAssetUrl(pathOrUrl: string): string {
   const value = (pathOrUrl || '').trim()
@@ -74,26 +86,13 @@ export async function buildPageMetadata({
   const title = t('metaTitle')
   const description = t('metaDescription')
   const canonical = localizedPath(locale, path)
-  const languages: Record<string, string> = {}
-  for (const loc of routing.locales) {
-    languages[loc] = localizedPath(loc, path)
-  }
+  const languages = hreflangLanguages(path, [namespace])
 
   return {
     title,
     description,
     keywords: KEYWORDS_BY_NAMESPACE[namespace] ?? DEFAULT_KEYWORDS,
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        'max-image-preview': 'large',
-        'max-snippet': -1,
-        'max-video-preview': -1,
-      },
-    },
+    robots: robotsFor(locale, [namespace]),
     alternates: {
       canonical,
       languages,

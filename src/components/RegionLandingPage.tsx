@@ -5,8 +5,7 @@ import DisclaimerFooter from '@/components/DisclaimerFooter'
 import InfoHero from '@/components/InfoHero'
 import ListingCard from '@/components/ListingCard'
 import type { PublicListing } from '@/lib/listings'
-import { absoluteAssetUrl, localizedPath } from '@/lib/seo'
-import { routing } from '@/i18n/routing'
+import { absoluteAssetUrl, hreflangLanguages, localizedPath } from '@/lib/seo'
 
 export type RegionArea = { heading: string; body: string }
 export type RegionBullet = { title: string; body: string }
@@ -42,12 +41,17 @@ type Props = {
   listings: PublicListing[]
 }
 
-export function buildRegionMetadata(locale: string, content: RegionPageContent): Metadata {
-  const canonical = localizedPath(locale, content.path)
-  const languages: Record<string, string> = {}
-  for (const loc of routing.locales) {
-    languages[loc] = localizedPath(loc, content.path)
-  }
+export function buildRegionMetadata(
+  locale: string,
+  content: RegionPageContent,
+  /** Locales that have their own translated content for this page (English is implied). */
+  translatedLocales: string[] = []
+): Metadata {
+  const own = locale === 'en' || translatedLocales.includes(locale)
+  // Untranslated locale versions repeat the English text: point them at the English URL.
+  const canonical = localizedPath(own ? locale : 'en', content.path)
+  const languages = hreflangLanguages(content.path, null)
+  for (const loc of translatedLocales) languages[loc] = localizedPath(loc, content.path)
   const ogImage = absoluteAssetUrl('/hero.jpg')
 
   return {

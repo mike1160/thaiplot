@@ -34,7 +34,7 @@
     "guideLiving": "Wonen: kosten & bank",
     "guideIslands": "Thaise eilanden — duiken, snorkelen & bestemmingen",
     "guideKohPhanganInvestors": "Buitenlandse investeerders Koh Phangan",
-    "guideCulture": "Thai culture & customs",
+    "guideCulture": "Thaise cultuur & gewoonten",
     "news": "Thailand nieuws",
     "guideRetirementRanking": "Thailand pensioenranking #4",
     "guideWaiairApp": "WaiAir app",
@@ -54,7 +54,7 @@
   },
   "common": {
     "lineAgent": "💬 LINE Agent",
-    "contactThanathip": "Contact Thanathip",
+    "contactThanathip": "Contact met Thanathip",
     "legalFooterDisclaimer": "Juridische disclaimer",
     "legalFooterPrivacy": "Privacybeleid",
     "disclaimerFooter": "De informatie op deze site is uitsluitend bedoeld als algemene informatie en vormt geen juridisch, financieel, fiscaal, medisch of lifestyle-advies. Raadpleeg altijd onafhankelijk professioneel advies vóór vastgoedtransacties of gezondheidskeuzes in Thailand.",
@@ -112,7 +112,10 @@
       "islands": "Thaise eilanden",
       "culture": "Thai culture",
       "news": "Nieuws",
-      "retirementRanking": "Pensioenranking 2026"
+      "retirementRanking": "Pensioenranking 2026",
+      "landPrices": "Grondprijzen Hua Hin",
+      "soi112Plan": "Ontwikkelplan Soi 112",
+      "listingDetail": "Advertentie"
     }
   },
   "homepage": {
@@ -123,7 +126,7 @@
     "ctaList": "Plaats op ThaiPlot",
     "filterAll": "Alles",
     "featuredTitle": "Nu te koop",
-    "contactAgent": "Contact agent",
+    "contactAgent": "Contact makelaar",
     "agentTitle": "Onze lokale landspecialist",
     "agentRole": "Thaise landagent — Hua Hin & omgeving",
     "agentListingsTitle": "Aanbod van Thanathip",
@@ -133,7 +136,7 @@
     "footerExplore": "Ontdekken",
     "footerRegions": "Regio's",
     "footerResources": "Resources",
-    "footerPartner": "Partner site",
+    "footerPartner": "Partnersite",
     "footerPartnerHuaHinLand": "Hua Hin Land",
     "footerCopyright": "© 2026 ThaiPlot · Onafhankelijke Thailand marketplace",
     "donateTitle": "🐾 Geef hoop aan straathonden in Thailand",
@@ -156,7 +159,7 @@
       "note": "Gratis · iOS App Store"
     },
     "widgets": {
-      "sectionAria": "Live Thailand data",
+      "sectionAria": "Actuele Thailand-gegevens",
       "propertyNews": "Vastgoed nieuws",
       "propertyNewsSource": "Bangkok Post Property",
       "propertyNewsEmpty": "Vastgoednieuws is tijdelijk niet beschikbaar.",
@@ -598,9 +601,9 @@
   "partnerLinks": {
     "title": "Meer informatie",
     "cta": "Meer lezen op Hua Hin Land →",
-    "europeanRetirees": "Retiring here — Europeans",
-    "usaRetirees": "Retiring here — Americans",
-    "foreignBuyers": "Foreign buyers guide",
+    "europeanRetirees": "Met pensioen hier — Europeanen",
+    "usaRetirees": "Met pensioen hier — Amerikanen",
+    "foreignBuyers": "Gids voor buitenlandse kopers",
     "chanote": "Chanote-titelakte uitgelegd",
     "homepage": "Hua Hin Land homepage",
     "furtherReadingTitle": "Verder lezen op Hua Hin Land",
@@ -622,7 +625,7 @@
     "linkTransport": "Vervoer, verkeer & reizen",
     "linkLiving": "Wonen: kosten, belasting, bank, school",
     "linkIslands": "Thaise eilanden — duiken & snorkelen",
-    "linkCulture": "Thai culture & customs",
+    "linkCulture": "Thaise cultuur & gewoonten",
     "furtherReadingUpdates": "Verder lezen — actuele informatie",
     "thaigerVisaExpats": "Thailand pensioenvisum — laatste regels (The Thaiger)",
     "thaigerVisaFavourite": "Thailand blijft expat-favoriet, nieuwe regels 2026 (The Thaiger)",
@@ -644,68 +647,68 @@
     "title": "Land kopen in Thailand als buitenlander",
     "subtitle": "Een duidelijk overzicht van juridische opties, titelakten, kosten en checks vóór je land koopt in Thailand.",
     "foreigners": {
-      "title": "Can foreigners own land?",
+      "title": "Mogen buitenlanders grond bezitten?",
       "paras": [
-        "Foreigners generally cannot own freehold land in Thailand in their own name. Thai law reserves freehold land ownership for Thai nationals and certain Thai legal entities.",
-        "That does not mean foreigners cannot control or enjoy land. Common structures include long-term leasehold, ownership of a building on leased land, and — with careful legal advice — use of a Thai company where rules are followed correctly.",
-        "Always work with an independent Thai lawyer. Structures that look simple on paper can create serious risk if they are used incorrectly."
+        "Buitenlanders kunnen in Thailand in principe geen grond in volle eigendom op eigen naam bezitten. De Thaise wet reserveert grondeigendom voor Thaise staatsburgers en bepaalde Thaise rechtspersonen.",
+        "Dat betekent niet dat buitenlanders geen grond kunnen gebruiken of beheren. Gangbare constructies zijn langdurige erfpacht (leasehold), eigendom van een gebouw op gehuurde grond en — met zorgvuldig juridisch advies — een Thais bedrijf, mits alle regels correct worden gevolgd.",
+        "Werk altijd met een onafhankelijke Thaise advocaat. Constructies die op papier simpel lijken, kunnen bij verkeerd gebruik grote risico's opleveren."
       ]
     },
     "leasehold": {
-      "title": "Leasehold 30+30+30 years",
+      "title": "Leasehold 30+30+30 jaar",
       "paras": [
-        "A registered lease is one of the most common ways for foreigners to secure long-term use of land. Leases are often structured as 30 years, with options to renew for additional 30-year periods (commonly described as 30+30+30).",
-        "Registration at the Land Office is essential. Unregistered lease arrangements provide weaker protection. Renewal options should be drafted carefully so they are as enforceable as possible under Thai law.",
-        "Leasehold can work well for villas and holiday homes, but terms on transfer, inheritance, building rights and early termination must be negotiated up front."
+        "Een geregistreerd huurcontract (lease) is een van de meest gebruikte manieren voor buitenlanders om grond voor lange tijd te gebruiken. Leases lopen meestal 30 jaar, met opties om te verlengen met nog eens 30 jaar (vaak omschreven als 30+30+30).",
+        "Registratie bij het Land Office is essentieel. Niet-geregistreerde afspraken bieden veel minder bescherming. Verlengingsopties moeten zorgvuldig worden opgesteld, zodat ze onder Thais recht zo goed mogelijk afdwingbaar zijn.",
+        "Leasehold werkt goed voor villa's en vakantiehuizen, maar afspraken over overdracht, erfenis, bouwrechten en vroegtijdige beëindiging moeten vooraf worden onderhandeld."
       ]
     },
     "company": {
-      "title": "Thai company structure",
+      "title": "Constructie via een Thais bedrijf",
       "paras": [
-        "Some buyers use a Thai limited company to hold land. Thai companies can own land if they meet ownership and control requirements under Thai law.",
-        "Nominee arrangements that hide true foreign control are illegal and high-risk. A compliant structure needs real Thai shareholders with genuine economic interest, proper bookkeeping, and ongoing corporate filings.",
-        "Company ownership is not a shortcut. It requires tax compliance, annual accounts and specialist legal setup. Treat it as a long-term business structure, not a paperwork trick."
+        "Sommige kopers houden grond aan via een Thaise limited company. Thaise bedrijven mogen grond bezitten als ze voldoen aan de wettelijke eisen voor eigendom en zeggenschap.",
+        "Nominee-constructies die de werkelijke buitenlandse zeggenschap verbergen zijn illegaal en zeer riskant. Een correcte constructie heeft echte Thaise aandeelhouders met een echt economisch belang, een goede boekhouding en doorlopende verplichte opgaven.",
+        "Een bedrijf is geen kortere weg. Het vraagt fiscale naleving, jaarrekeningen en een deskundige juridische opzet. Zie het als een langdurige bedrijfsstructuur, niet als een papieren truc."
       ]
     },
     "titles": {
-      "title": "Title deed types: Chanote, Nor Sor 3 Gor, Nor Sor 3",
+      "title": "Soorten eigendomsakten: Chanote, Nor Sor 3 Gor, Nor Sor 3",
       "paras": [
-        "Chanote (Nor Sor 4 Jor) is the strongest common title. Boundaries are precisely surveyed and ownership is clearly registered — preferred for most purchases.",
-        "Nor Sor 3 Gor can be upgraded toward Chanote and offers relatively strong rights, but may still involve boundary or upgrade steps. Nor Sor 3 is weaker and often needs more due diligence before any purchase.",
-        "Never rely on a photo of a title alone. Confirm the document type, owners, encumbrances and land location at the Land Office or with a qualified lawyer."
+        "Chanote (Nor Sor 4 Jor) is de sterkste gangbare akte. De grenzen zijn exact ingemeten en het eigendom is duidelijk geregistreerd — de voorkeur bij de meeste aankopen.",
+        "Nor Sor 3 Gor kan worden opgewaardeerd naar Chanote en geeft relatief sterke rechten, maar kan nog meet- of omzettingsstappen vragen. Nor Sor 3 is zwakker en vraagt vóór aankoop meestal meer onderzoek.",
+        "Vertrouw nooit alleen op een foto van de akte. Laat het type akte, de eigenaren, lasten en de ligging van het perceel bevestigen bij het Land Office of door een bevoegde advocaat."
       ]
     },
     "dueDiligence": {
-      "title": "Due diligence checklist",
+      "title": "Checklist voor het onderzoek (due diligence)",
       "paras": [
-        "1) Verify the title type, owner names and exact plot at the Land Office. 2) Check mortgages, liens, court orders and overlapping claims. 3) Confirm access roads, utilities and zoning or local restrictions.",
-        "4) Review building permits and any existing structures. 5) For company sellers, inspect company documents and authority to sell. 6) Walk the land with a surveyor when boundaries matter.",
-        "7) Use an escrow or staged payment plan where possible. 8) Translate and understand every contract before signing. 9) Budget for transfer fees, taxes and lawyer costs separately from the purchase price."
+        "1) Controleer het type akte, de namen van de eigenaren en het exacte perceel bij het Land Office. 2) Controleer hypotheken, beslagen, rechterlijke uitspraken en overlappende claims. 3) Bevestig toegangswegen, nutsvoorzieningen en bestemmings- of lokale beperkingen.",
+        "4) Bekijk bouwvergunningen en bestaande bebouwing. 5) Is de verkoper een bedrijf, controleer dan de bedrijfsdocumenten en de bevoegdheid om te verkopen. 6) Loop het perceel na met een landmeter als de grenzen ertoe doen.",
+        "7) Gebruik waar mogelijk een derdenrekening of betaling in termijnen. 8) Laat elk contract vóór ondertekening vertalen en begrijp het. 9) Reserveer overdrachtskosten, belastingen en advocaatkosten apart van de koopprijs."
       ]
     },
     "costs": {
-      "title": "Transfer costs and taxes",
+      "title": "Overdrachtskosten en belastingen",
       "paras": [
-        "Transfer fees and taxes depend on the transaction type, declared value and whether the seller is an individual or company. Common items include transfer fee, specific business tax or stamp duty, and withholding tax.",
-        "Who pays what is often negotiated in the sales contract. Do not assume Thai practice matches your home country. Ask your lawyer for a written cost estimate before you commit.",
-        "Under-declaring values to reduce tax is illegal and can create future problems when you sell or refinance."
+        "Overdrachtskosten en belastingen hangen af van het soort transactie, de opgegeven waarde en of de verkoper een particulier of een bedrijf is. Gebruikelijke posten zijn de overdrachtsheffing, specific business tax of zegelrecht, en bronbelasting.",
+        "Wie wat betaalt wordt vaak in het koopcontract afgesproken. Ga er niet van uit dat de Thaise praktijk gelijk is aan die in Nederland of België. Vraag uw advocaat om een schriftelijke kostenraming voordat u zich vastlegt.",
+        "Een te lage waarde opgeven om belasting te besparen is illegaal en kan later problemen geven bij verkoop of herfinanciering."
       ]
     },
     "faq": {
       "title": "FAQ",
       "paras": [
-        "Q: Can I put land in my Thai spouse’s name? A: Possible in some cases, but marital property and divorce risk must be understood first — get independent advice.",
-        "Q: Is Chanote required? A: Not always, but it is usually the safest and most bankable title for serious purchases.",
-        "Q: How long does a transfer take? A: Straightforward deals can complete in days once documents are ready; complex company or financing cases take longer.",
-        "Q: Should I use ThaiData before buying? A: Yes — verify public records early, then confirm everything with a lawyer before you pay a deposit."
+        "V: Kan ik grond op naam van mijn Thaise partner zetten? A: In sommige gevallen wel, maar u moet eerst het huwelijksvermogensrecht en het risico bij een scheiding begrijpen — vraag onafhankelijk advies.",
+        "V: Is een Chanote verplicht? A: Niet altijd, maar voor serieuze aankopen is het meestal de veiligste en best financierbare akte.",
+        "V: Hoe lang duurt een overdracht? A: Eenvoudige deals kunnen binnen enkele dagen rond zijn zodra de documenten klaar zijn; zaken met een bedrijf of financiering duren langer.",
+        "V: Moet ik ThaiData gebruiken vóór aankoop? A: Ja — controleer openbare registers vroeg, en laat daarna alles bevestigen door een advocaat voordat u een aanbetaling doet."
       ]
     },
     "livingAfter": {
-      "title": "Na de koop: wonen, belasting & jaarkosten",
+      "title": "Na de aankoop: wonen, belasting & jaarlijkse kosten",
       "paras": [
-        "De koopprijs is het begin. Reken daarna onderhoud, common fees, tuin/pool, periodieke heffingen, verzekering van het pand, en — als je er woont — je maandelijkse levensonderhoud en zorgpolis.",
-        "Fiscale gevolgen van bezit, verhuur of latere verkoop horen bij een adviseur, niet bij een listingpagina. Onze gids Wonen in Thailand schetst belastingen, bankzaken en schoolkeuze op hoofdlijnen.",
-        "Gezinnen: check reistijd naar internationale scholen vóór je een afgelegen perceel koopt. Forenzen in de hitte is een andere realiteit dan de bezichtiging op zondagmiddag."
+        "De koopprijs is pas het begin. Reken daarna op onderhoud, servicekosten, tuin/zwembad, periodieke heffingen, opstalverzekering en — als u er woont — maandelijkse kosten van levensonderhoud en een zorgverzekering.",
+        "De fiscale gevolgen van bezitten, verhuren of later verkopen horen bij een adviseur, niet op een advertentiepagina. Onze gids over wonen in Thailand geeft een overzicht van belastingen, bankzaken en scholen.",
+        "Gezinnen: controleer vóór de aankoop van een afgelegen perceel de reistijd naar internationale scholen. Dagelijks rijden in de hitte is iets anders dan een bezichtiging op zondag."
       ]
     }
   },
@@ -715,40 +718,40 @@
     "title": "Wat is een Chanote-titelakte?",
     "subtitle": "Chanote (Nor Sor 4 Jor) is de gouden standaard voor landeigendomsdocumenten in Thailand.",
     "what": {
-      "title": "What Chanote (NS4J) means",
+      "title": "Wat Chanote (NS4J) betekent",
       "paras": [
-        "A Chanote, formally Nor Sor 4 Jor (NS4J), is a full ownership title deed issued by the Thai Land Department. It confirms ownership rights and shows precisely surveyed boundaries.",
-        "Because the plot is measured with accurate GPS/survey methods, Chanote land is typically easier to transfer, finance and develop than land with weaker documents."
+        "Een Chanote, officieel Nor Sor 4 Jor (NS4J), is een volwaardige eigendomsakte van het Thaise Land Department. Het bevestigt het eigendomsrecht en toont exact ingemeten grenzen.",
+        "Omdat het perceel met nauwkeurige GPS-/meetmethoden is vastgelegd, is Chanote-grond doorgaans makkelijker over te dragen, te financieren en te bebouwen dan grond met zwakkere documenten."
       ]
     },
     "safest": {
-      "title": "Why Chanote is considered the safest",
+      "title": "Waarom Chanote als het veiligst geldt",
       "paras": [
-        "Chanote provides the clearest evidence of ownership and plot limits. That reduces disputes about where the land starts and ends, and makes Land Office transfers more straightforward.",
-        "Banks and serious buyers usually prefer Chanote. Weaker titles can still be valuable, but they often need upgrades, extra surveys or higher legal risk buffers."
+        "Chanote geeft het duidelijkste bewijs van eigendom en perceelgrenzen. Dat voorkomt discussies over waar de grond begint en eindigt, en maakt overdrachten bij het Land Office eenvoudiger.",
+        "Banken en serieuze kopers geven meestal de voorkeur aan Chanote. Zwakkere aktes kunnen nog steeds waardevol zijn, maar vragen vaak een opwaardering, extra inmeting of een grotere juridische marge."
       ]
     },
     "verify": {
-      "title": "How to verify a Chanote",
+      "title": "Zo controleert u een Chanote",
       "paras": [
-        "Ask for clear scans of every page, then confirm details at the local Land Office: title number, owner, area, location and any registrations against the land.",
-        "Cross-check the physical land against the title map. If something feels off — different owners, odd boundaries, missing pages — pause the deal.",
-        "You can start with public-record checks via ThaiData, then complete formal verification with a Thai property lawyer before paying a deposit."
+        "Vraag duidelijke scans van elke pagina en bevestig de gegevens bij het lokale Land Office: aktenummer, eigenaar, oppervlakte, ligging en alle inschrijvingen op de grond.",
+        "Vergelijk het perceel in het echt met de kaart op de akte. Klopt er iets niet — andere eigenaren, vreemde grenzen, ontbrekende pagina's — zet de deal dan stil.",
+        "U kunt beginnen met een controle van openbare registers via ThaiData en de formele controle daarna afronden met een Thaise vastgoedadvocaat, vóórdat u een aanbetaling doet."
       ]
     },
     "garuda": {
-      "title": "What the Red Garuda means",
+      "title": "Wat de Rode Garuda betekent",
       "paras": [
-        "Many Chanote documents show the Garuda emblem associated with official Thai government paperwork. Buyers often call strong Chanote papers “Red Garuda” titles in everyday conversation.",
-        "The emblem itself is not a substitute for verification. Always confirm authenticity and current ownership through official channels, not by appearance alone."
+        "Veel Chanote-documenten dragen het Garuda-embleem van officiële Thaise overheidspapieren. In de praktijk noemen kopers sterke Chanote-aktes vaak 'Rode Garuda'.",
+        "Het embleem zelf vervangt geen controle. Bevestig echtheid en huidig eigendom altijd via officiële kanalen, nooit alleen op het uiterlijk."
       ]
     },
     "compare": {
-      "title": "Comparison with other titles",
+      "title": "Vergelijking met andere aktes",
       "paras": [
-        "Chanote: strongest common freehold title, precise survey, preferred for purchase and lending.",
-        "Nor Sor 3 Gor: usable and often upgradeable, but may need more checks than Chanote.",
-        "Nor Sor 3 / weaker documents: higher uncertainty on boundaries and upgrade path — only proceed with specialist advice and thorough due diligence."
+        "Chanote: sterkste gangbare eigendomsakte, exacte inmeting, de voorkeur bij koop en financiering.",
+        "Nor Sor 3 Gor: bruikbaar en vaak op te waarderen, maar vraagt meer controle dan Chanote.",
+        "Nor Sor 3 / zwakkere documenten: meer onzekerheid over grenzen en opwaardering — ga alleen verder met deskundig advies en grondig onderzoek."
       ]
     }
   },
@@ -758,38 +761,38 @@
     "title": "Hua Hin vastgoedmarkt 2026",
     "subtitle": "Vraag, prijzen en buurten voor land en woningen in Hua Hin.",
     "overview": {
-      "title": "Market overview",
+      "title": "Marktoverzicht",
       "paras": [
-        "Hua Hin remains one of Thailand’s most established lifestyle destinations for Thai families and international residents. Demand is supported by beach access, hospitals, international schools, golf and a calmer pace than Bangkok or Phuket.",
-        "The market mixes freehold condos, villas and land plots — including Chanote land popular with long-term buyers and villa developers."
+        "Hua Hin blijft een van de meest gevestigde woon- en vakantieplaatsen van Thailand, voor Thaise gezinnen en internationale bewoners. De vraag wordt gedragen door het strand, ziekenhuizen, internationale scholen, golf en een rustiger tempo dan Bangkok of Phuket.",
+        "De markt bestaat uit appartementen in eigendom, villa's en bouwgrond — waaronder Chanote-grond die populair is bij langetermijnkopers en villaontwikkelaars."
       ]
     },
     "prices": {
-      "title": "Price trends",
+      "title": "Prijsontwikkeling",
       "paras": [
-        "Land pricing varies widely by road access, views, utilities and distance to the beach or town. Prime plots near golf communities and well-connected sois command premiums.",
-        "In 2026, well-located Chanote land with road and utility access continues to attract attention, while remote or weakly titled plots trade more slowly and at discounts."
+        "Grondprijzen lopen sterk uiteen naar toegangsweg, uitzicht, nutsvoorzieningen en afstand tot strand of stad. Toppercelen bij golfgemeenschappen en aan goed bereikbare soi's brengen een meerprijs op.",
+        "In 2026 blijft goed gelegen Chanote-grond met weg en aansluitingen gewild, terwijl afgelegen percelen of percelen met een zwakke akte langzamer en met korting verkopen."
       ]
     },
     "areas": {
       "title": "Best areas",
       "paras": [
-        "Popular zones include areas near Black Mountain, Khao Tao / Soi 105 corridors, Thap Tai and established neighbourhoods with easy town access.",
-        "Buyers should weigh daily convenience (shops, hospitals, beach) against privacy, mountain views and plot size. Visit at different times of day before deciding."
+        "Populaire zones zijn de omgeving van Black Mountain, de corridors Khao Tao / Soi 105, Thap Tai en gevestigde wijken dicht bij de stad.",
+        "Kopers moeten dagelijks gemak (winkels, ziekenhuizen, strand) afwegen tegen privacy, bergzicht en perceelgrootte. Bezoek de plek op verschillende momenten van de dag voordat u beslist."
       ]
     },
     "expats": {
-      "title": "Why expats choose Hua Hin",
+      "title": "Waarom expats voor Hua Hin kiezen",
       "paras": [
-        "Expats value Hua Hin for healthcare, walkable town energy without mega-city intensity, golf lifestyle and a large international community.",
-        "Many combine a Hua Hin base with trips to Bangkok (roughly 3–4 hours by car/train) while keeping a quieter home environment."
+        "Expats waarderen Hua Hin om de zorg, een levendige stad zonder grootstedelijke drukte, het golfleven en een grote internationale gemeenschap.",
+        "Velen combineren een basis in Hua Hin met uitstapjes naar Bangkok (ongeveer 2,5–3 uur met de auto, 3,5–4 uur met de trein) en houden zo een rustiger thuis."
       ]
     },
     "outlook": {
-      "title": "Investment outlook",
+      "title": "Vooruitzichten voor investeerders",
       "paras": [
-        "Long-term interest is tied to lifestyle demand rather than pure short-term speculation. Quality land with clear title and access tends to hold attention better than speculative fringe plots.",
-        "As always, verify title, access and development rules before you buy — and model holding costs, not only purchase price."
+        "De interesse op lange termijn komt voort uit de vraag naar woonkwaliteit, niet uit kortetermijnspeculatie. Goede grond met een duidelijke akte en toegang blijft beter in trek dan speculatieve randpercelen.",
+        "Zoals altijd: controleer akte, toegang en bouwregels vóór de aankoop — en reken ook de vaste lasten door, niet alleen de koopprijs."
       ]
     }
   },
@@ -799,39 +802,39 @@
     "title": "Pranburi vastgoedgids",
     "subtitle": "Ten zuiden van Hua Hin: strand, natuur en vaak toegankelijkere landprijzen.",
     "overview": {
-      "title": "Overview of Pranburi",
+      "title": "Overzicht van Pranburi",
       "paras": [
-        "Pranburi sits south of Hua Hin in Prachuap Khiri Khan province. It is known for quieter beaches, seafood, pine coastal stretches and growing villa interest.",
-        "Buyers often look here for holiday homes, small resorts and land with a more relaxed feel than central Hua Hin."
+        "Pranburi ligt ten zuiden van Hua Hin in de provincie Prachuap Khiri Khan. Het staat bekend om rustigere stranden, zeevruchten, kuststroken met dennenbomen en een groeiende interesse in villa's.",
+        "Kopers zoeken hier vaak vakantiehuizen, kleine resorts en grond met een meer ontspannen sfeer dan in het centrum van Hua Hin."
       ]
     },
     "beach": {
       "title": "Beach areas",
       "paras": [
-        "Coastal pockets and areas toward Khao Kalok / Pak Nam attract buyers who want sea breeze and weekend hospitality potential.",
-        "Always confirm flood risk, road quality and setback rules for beach-adjacent land before offering."
+        "Kuststroken en het gebied richting Khao Kalok / Pak Nam trekken kopers die zeewind en verhuurpotentieel voor weekendgasten zoeken.",
+        "Controleer bij grond nabij het strand altijd het overstromingsrisico, de kwaliteit van de weg en de afstandsregels voordat u een bod doet."
       ]
     },
     "prices": {
       "title": "Prices",
       "paras": [
-        "Land and villa prices are often more accessible than comparable beach-adjacent inventory closer to Hua Hin town, though prime plots still command strong numbers.",
-        "Compare price per rai carefully against title quality, road frontage and utility readiness — not only distance to the sand."
+        "Grond- en villaprijzen liggen vaak lager dan vergelijkbaar aanbod bij het strand dichter bij Hua Hin, al brengen toppercelen nog steeds stevige prijzen op.",
+        "Vergelijk de prijs per rai zorgvuldig met de kwaliteit van de akte, de wegfront en de aansluitingen — niet alleen met de afstand tot het zand."
       ]
     },
     "growth": {
-      "title": "Why Pranburi is growing",
+      "title": "Waarom Pranburi groeit",
       "paras": [
-        "Improved road access, hospitality demand and buyers priced out of prime Hua Hin pockets all support interest in Pranburi.",
-        "Growth is uneven: well-connected Chanote land near amenities moves differently from remote agricultural plots."
+        "Betere wegen, toeristische vraag en kopers voor wie de beste plekken in Hua Hin te duur zijn geworden, stuwen de interesse in Pranburi.",
+        "De groei is ongelijk: goed bereikbare Chanote-grond bij voorzieningen ontwikkelt zich anders dan afgelegen landbouwgrond."
       ]
     },
     "compare": {
-      "title": "Comparison with Hua Hin",
+      "title": "Vergelijking met Hua Hin",
       "paras": [
-        "Hua Hin: larger town services, hospitals, malls and a bigger year-round community.",
-        "Pranburi: quieter coastal lifestyle, nature feel, and frequently better value for land size — with fewer big-city conveniences on the doorstep.",
-        "Many buyers visit both markets in one trip before choosing where daily life will feel better."
+        "Hua Hin: meer stedelijke voorzieningen, ziekenhuizen, winkelcentra en een grotere gemeenschap die er het hele jaar woont.",
+        "Pranburi: rustiger kustleven, meer natuur en vaak meer grond voor uw geld — met minder grootstedelijk gemak om de hoek.",
+        "Veel kopers bezoeken beide markten in één reis voordat ze kiezen waar het dagelijks leven beter voelt."
       ]
     }
   },
@@ -841,46 +844,46 @@
     "title": "Thailand pensioenvisa gids",
     "subtitle": "Belangrijke visumroutes voor gepensioneerden en long-stay residenten.",
     "oa": {
-      "title": "Non-Immigrant OA (retirement) visa",
+      "title": "Non-Immigrant OA-visum (pensioen)",
       "paras": [
-        "The OA retirement visa is commonly used by people aged 50+ who meet financial and documentation requirements set by Thai Immigration / embassies.",
-        "Rules can include bank deposit or income thresholds, criminal record checks and medical certificates. Confirm the latest requirements for your nationality before applying."
+        "Het OA-pensioenvisum wordt veel gebruikt door 50-plussers die voldoen aan de financiële en documentaire eisen van de Thaise immigratiedienst en ambassades.",
+        "De eisen kunnen een minimumsaldo of minimuminkomen, een verklaring omtrent gedrag en een medische verklaring omvatten. Controleer vóór de aanvraag de actuele eisen voor uw nationaliteit."
       ]
     },
     "elite": {
-      "title": "Thailand Privilege (Elite) visa",
+      "title": "Thailand Privilege-visum (Elite)",
       "paras": [
-        "Thailand Privilege membership packages provide long-stay privileges for a membership fee, with different validity lengths and benefits depending on the tier.",
-        "It is a premium pathway rather than a classic retirement visa. Compare total cost against OA/LTR options and your travel plans."
+        "Thailand Privilege-lidmaatschappen geven tegen een lidmaatschapsfee privileges voor lang verblijf, met verschillende looptijden en voordelen per niveau.",
+        "Het is eerder een premiumroute dan een klassiek pensioenvisum. Vergelijk de totale kosten met OA- en LTR-opties en uw reisplannen."
       ]
     },
     "ltr": {
-      "title": "Long-Term Resident (LTR) visa",
+      "title": "Long-Term Resident-visum (LTR)",
       "paras": [
-        "The LTR visa targets certain groups such as wealthy pensioners and other qualified categories defined by the government program.",
-        "Benefits and criteria differ from OA. If you may qualify, review official Board of Investment / LTR guidance or consult an immigration specialist."
+        "Het LTR-visum richt zich op bepaalde groepen, zoals vermogende gepensioneerden en andere categorieën die het overheidsprogramma vaststelt.",
+        "Voordelen en criteria verschillen van het OA-visum. Komt u mogelijk in aanmerking, lees dan de officiële informatie van de Board of Investment / LTR of vraag een immigratiespecialist."
       ]
     },
     "finance": {
-      "title": "Financial requirements",
+      "title": "Financiële eisen",
       "paras": [
-        "Most long-stay options require proof of funds or income. Exact numbers change over time and may differ by embassy or immigration office practice.",
-        "Keep bank letters, statements and translations organised. Underfunded applications are a common cause of delay."
+        "De meeste opties voor lang verblijf vragen een bewijs van saldo of inkomen. De exacte bedragen veranderen en kunnen per ambassade of immigratiekantoor verschillen.",
+        "Houd bankbrieven, afschriften en vertalingen op orde. Onvoldoende onderbouwde aanvragen zijn een veelvoorkomende oorzaak van vertraging."
       ]
     },
     "insurance": {
-      "title": "Health insurance",
+      "title": "Zorgverzekering",
       "paras": [
-        "Health cover is increasingly important for visa and practical living reasons. Confirm whether your chosen visa category requires Thai or international insurance with minimum coverage.",
-        "Private hospitals in Hua Hin and Bangkok are a major reason many retirees settle on the Eastern Gulf — budget insurance premiums into your annual cost of living."
+        "Een zorgverzekering wordt steeds belangrijker, voor het visum en in de praktijk. Controleer of uw visumcategorie een Thaise of internationale verzekering met minimale dekking vereist.",
+        "De privéziekenhuizen in Hua Hin en Bangkok zijn een belangrijke reden dat veel gepensioneerden zich aan de Golf van Thailand vestigen — neem de premie mee in uw jaarlijkse kosten van levensonderhoud."
       ]
     },
     "bankingLiving": {
-      "title": "Bankbrieven, deposito’s & wonen",
+      "title": "Bankbrieven, saldo & kosten van levensonderhoud",
       "paras": [
-        "Veel long-stay- en pensioenroutes vragen financiële bewijzen: banktegoeden, maandelijkse inkomsten of combinaties daarvan. Exacte bedragen en acceptatieregels wijzigen — check Immigratie of een specialist voor jouw nationaliteit en visumtype.",
-        "Een Thaise bankrekening helpt bij lokale betalingen en soms bij het tonen van tegoeden, maar “een rekening hebben” is niet hetzelfde als voldoen aan Immigratie-eisen. Plan bankafspraken vóór je verlengingsdatum.",
-        "Uitgebreider: kosten van levensonderhoud, belastingen, scholen en rijden staan in onze gids Wonen in Thailand. Koppel dit aan zorgverzekering (gezondheidsgids) zodat je jaarbudget klopt."
+        "Veel routes voor lang verblijf en pensioen vragen financieel bewijs: banksaldo, maandinkomen of een combinatie. Bedragen en regels veranderen — controleer ze voor uw nationaliteit en visumtype bij de immigratiedienst of een specialist.",
+        "Een Thaise bankrekening helpt bij lokale betalingen en soms bij het aantonen van saldo, maar een rekening hebben is niet hetzelfde als voldoen aan de eisen van immigratie. Maak bankafspraken ruim vóór uw verlengingsdatum.",
+        "Meer: kosten van levensonderhoud, belastingen, scholen en autorijden staan in onze gids over wonen in Thailand. Combineer dat met een zorgverzekering (gezondheidsgids), zodat uw jaarbudget realistisch is."
       ]
     }
   },
@@ -890,11 +893,11 @@
     "title": "Land te koop in Hua Hin, Thailand",
     "intro": "Hua Hin blijft een van de meest praktische plekken in Thailand om land te kopen als je strand, zorg en een gevestigde expatgemeenschap wilt — zonder de drukte van Bangkok.",
     "paras": [
-      "Hua Hin sits on the Gulf of Thailand in Prachuap Khiri Khan province, roughly 200 km southwest of Bangkok. The drive from the capital takes about three hours on a good day, and Hua Hin Airport plus train links keep weekend and long-stay travel realistic for buyers who split time between cities. That accessibility is a major reason European and Scandinavian retirees have treated Hua Hin as a second-home base for decades.",
-      "For land buyers, the town mixes lifestyle amenity with development potential. You are close to a proper beachfront, Bluport and Market Village shopping, Bangkok Hospital Hua Hin, San Paolo Hospital, and multiple golf courses within a short drive. Evening markets, jazz bars and seafood restaurants give the social life that many inland provinces lack — while still feeling calmer than Phuket or Pattaya.",
-      "Popular buying corridors include Soi 112 / Thap Tai, Khao Tao and the wider southern approach toward Pak Nam Pran. Plots with a full Chanote title deed are the strongest option for transfer and financing discussions. Flat, buildable parcels with road access and water already on site reduce surprise construction costs. Always verify ownership, boundaries and zoning with an independent Thai lawyer and the Land Office before you commit.",
-      "Foreign buyers generally cannot hold freehold land in their own name, so structures such as long-term leasehold or carefully structured Thai companies are common — never casual nominee arrangements. ThaiPlot lists land and property from owners and agents across Hua Hin so you can compare size, title type and asking price in one place, then contact sellers directly.",
-      "Whether you want a villa plot near the coast, a larger parcel for boutique development, or a quieter inland site with mountain views, Hua Hin offers a rare balance of infrastructure and lifestyle. Explore the current Hua Hin listings below, or browse the full ThaiPlot marketplace for land across Thailand."
+      "Hua Hin ligt aan de Golf van Thailand in de provincie Prachuap Khiri Khan, ongeveer 200 km ten zuidwesten van Bangkok. De rit vanuit de hoofdstad duurt op een goede dag zo'n drie uur, en het vliegveld van Hua Hin en de treinverbindingen maken weekend- en langverblijf haalbaar voor kopers die hun tijd over twee steden verdelen. Die bereikbaarheid is een belangrijke reden waarom Europese en Scandinavische gepensioneerden Hua Hin al decennia als tweede thuis gebruiken.",
+      "Voor grondkopers combineert de stad woonkwaliteit met ontwikkelpotentieel. U zit dicht bij een echt strand, de winkelcentra Bluport en Market Village, Bangkok Hospital Hua Hin, San Paolo Hospital en meerdere golfbanen op korte rijafstand. Avondmarkten, jazzbars en visrestaurants bieden het sociale leven dat veel provincies in het binnenland missen — en toch is het rustiger dan Phuket of Pattaya.",
+      "Populaire koopgebieden zijn Soi 112 / Thap Tai, Khao Tao en het bredere zuidelijke gebied richting Pak Nam Pran. Percelen met een volledige Chanote zijn de sterkste optie voor overdracht en financiering. Vlakke, bebouwbare percelen met een toegangsweg en water op het terrein voorkomen onverwachte bouwkosten. Laat eigendom, grenzen en bestemming altijd controleren door een onafhankelijke Thaise advocaat en het Land Office voordat u zich vastlegt.",
+      "Buitenlandse kopers kunnen meestal geen grond in volle eigendom op eigen naam hebben; langdurige erfpacht (leasehold) of zorgvuldig opgezette Thaise bedrijven zijn daarom gebruikelijk — nooit losse nominee-constructies. ThaiPlot toont grond en vastgoed van eigenaren en makelaars in heel Hua Hin, zodat u grootte, type akte en vraagprijs op één plek vergelijkt en verkopers direct benadert.",
+      "Of u nu een villaperceel bij de kust zoekt, een groter perceel voor een boutiqueproject of een rustige plek in het binnenland met bergzicht: Hua Hin biedt een zeldzame balans tussen voorzieningen en levensstijl. Bekijk hieronder het actuele aanbod in Hua Hin, of doorzoek de hele ThaiPlot-marktplaats voor grond in heel Thailand."
     ],
     "listingsHeading": "Huidig aanbod in Hua Hin",
     "empty": "Er staan nu geen Hua Hin-listings live. Bekijk alle listings of kom later terug.",
@@ -906,11 +909,11 @@
     "title": "Land te koop in Pranburi, Thailand",
     "intro": "Pranburi en de Khao Kalok-kust bieden een rustiger alternatief voor centraal Hua Hin — dichtbij genoeg voor ziekenhuizen, winkels en golf, maar met meer stranddorp-gevoel.",
     "paras": [
-      "Pranburi sits just south of Hua Hin in Prachuap Khiri Khan province, along a stretch of Gulf coastline known for pine-lined beaches, fishing villages and the dramatic limestone of Khao Kalok. Many buyers discover the area after visiting Hua Hin and deciding they want more space, quieter nights and easier sea access without giving up regional amenities.",
-      "From Pranburi you can reach Hua Hin beach and Bluport in roughly 20–30 minutes depending on traffic, while Sam Roi Yot National Park and quieter coves are close for weekends. The area attracts villa builders, long-stay expats and investors who prefer a residential rhythm over a tourist strip. Seafood restaurants, small resorts and local markets define daily life more than malls or nightlife.",
-      "Land around Pak Nam Pran, Khao Kalok and the inland roads toward the hills varies widely in size and readiness. Look carefully at flood history, road quality, electricity and water connections, and whether the title is Chanote or a lesser deed type. Sea-breeze locations and elevated plots with mountain or water views tend to hold buyer interest, especially for pool-villa projects aimed at rental or personal use.",
-      "As elsewhere in Thailand, foreigners should plan ownership structures with specialist legal advice. Leasehold and compliant company structures are common paths; shortcuts that hide foreign control create serious risk. Due diligence at the Land Office — confirming the seller, plot boundaries and encumbrances — is non-negotiable before any deposit.",
-      "ThaiPlot highlights Pranburi and Khao Kalok listings alongside the wider Hua Hin corridor so you can compare coastal and near-coast options in one marketplace. Browse the Pranburi plots below, or open the full listings page to filter by size, title deed and price across Thailand."
+      "Pranburi ligt net ten zuiden van Hua Hin in de provincie Prachuap Khiri Khan, aan een stuk Golfkust dat bekendstaat om stranden met dennenbomen, vissersdorpen en de opvallende kalksteenrots Khao Kalok. Veel kopers ontdekken het gebied na een bezoek aan Hua Hin, als ze merken dat ze meer ruimte, rustiger nachten en makkelijker toegang tot zee willen zonder de regionale voorzieningen op te geven.",
+      "Vanuit Pranburi bent u afhankelijk van het verkeer in 20–30 minuten bij het strand van Hua Hin en Bluport, en het nationaal park Sam Roi Yot en rustige baaien liggen dichtbij voor het weekend. Het gebied trekt villabouwers, expats die er lang verblijven en investeerders die een woonritme verkiezen boven een toeristenstrip. Visrestaurants, kleine resorts en lokale markten bepalen het dagelijks leven meer dan winkelcentra of uitgaansleven.",
+      "Grond rond Pak Nam Pran, Khao Kalok en langs de wegen naar de heuvels verschilt sterk in grootte en gereedheid. Let goed op de overstromingsgeschiedenis, de kwaliteit van de weg, stroom- en wateraansluiting, en of de akte een Chanote of een lichter type is. Plekken met zeewind en hoger gelegen percelen met berg- of zeezicht blijven gewild, vooral voor poolvilla's voor verhuur of eigen gebruik.",
+      "Zoals overal in Thailand moeten buitenlanders hun eigendomsconstructie plannen met deskundig juridisch advies. Leasehold en correcte bedrijfsconstructies zijn gangbare routes; sluiproutes die buitenlandse zeggenschap verbergen zijn zeer riskant. Onderzoek bij het Land Office — de verkoper, de perceelgrenzen en eventuele lasten — is verplicht vóór elke aanbetaling.",
+      "ThaiPlot toont het aanbod in Pranburi en Khao Kalok naast de bredere Hua Hin-corridor, zodat u kust- en kustnabije opties op één marktplaats vergelijkt. Bekijk hieronder de percelen in Pranburi, of open de volledige aanbodpagina om in heel Thailand te filteren op grootte, akte en prijs."
     ],
     "listingsHeading": "Huidig aanbod in Pranburi",
     "empty": "Er staan nu geen Pranburi-listings live. Bekijk alle listings of kom later terug.",
@@ -922,12 +925,12 @@
     "title": "Land te koop bij Black Mountain, Hua Hin",
     "intro": "De Black Mountain-zone is een van Hua Hin’s bekendste woonadressen — met championship golf, internationale scholen en een verzorgde resort-lifestyle.",
     "paras": [
-      "Black Mountain sits inland from Hua Hin’s beach strip, yet remains a short drive from town centre, hospitals and shopping. The area is defined by Black Mountain Golf Club, water-park amenities and a cluster of villas and residential developments that attract golfers, families and investors who want a managed neighbourhood feel rather than a raw roadside plot.",
-      "Buyers looking near Black Mountain often prioritise privacy, road quality and proximity to leisure infrastructure. Plots here can support luxury pool villas aimed at owner-occupiers or high-end holiday lets. The international school presence adds demand from expat families, while golf membership culture supports year-round activity and a ready social network for newcomers.",
-      "Because this is a prestige corridor, due diligence matters even more. Confirm Chanote (or other deed) status, exact boundaries, access rights and whether utilities are already connected. Compare asking prices per rai against recent sales and construction budgets — finishing a villa to Black Mountain standards is a different cost profile than a simple holiday bungalow further south.",
-      "Foreign purchasers still face Thailand’s land-ownership rules. Work with an independent lawyer on leasehold terms or a compliant Thai company structure, and avoid nominee arrangements. A clear title search and site survey protect you in a zone where unfinished projects and optimistic marketing can confuse first-time buyers.",
-      "ThaiPlot surfaces land listed in and around the Black Mountain zone so you can review size, title type and location details before contacting the seller. See current Black Mountain–area listings below, or continue to the full marketplace for Hua Hin and Thailand-wide inventory.",
-      "If you are comparing inland prestige plots with beach-adjacent land farther south, use Black Mountain listings as a benchmark for infrastructure quality and asking prices in Hua Hin’s upper residential segment."
+      "Black Mountain ligt landinwaarts van het strand van Hua Hin, maar op korte afstand van het centrum, de ziekenhuizen en de winkels. Het gebied draait om de Black Mountain Golf Club, een waterpark en een cluster villa's en woonprojecten die golfers, gezinnen en investeerders trekken die een verzorgde woonomgeving zoeken in plaats van een kaal perceel langs de weg.",
+      "Kopers rond Black Mountain kijken vooral naar privacy, goede wegen en de nabijheid van recreatie. Percelen hier lenen zich voor luxe poolvilla's voor eigen gebruik of exclusieve vakantieverhuur. De internationale school zorgt voor vraag van expatgezinnen, en de golfcultuur geeft het hele jaar door leven en een kant-en-klaar sociaal netwerk voor nieuwkomers.",
+      "Omdat dit een prestigieuze corridor is, telt het onderzoek nog zwaarder. Controleer de status van de Chanote (of andere akte), de exacte grenzen, de toegangsrechten en of de aansluitingen er al liggen. Vergelijk vraagprijzen per rai met recente verkopen en bouwbudgetten — een villa op Black Mountain-niveau afbouwen heeft een heel ander kostenplaatje dan een eenvoudige vakantiebungalow verder naar het zuiden.",
+      "Ook hier gelden voor buitenlandse kopers de Thaise regels voor grondbezit. Werk met een onafhankelijke advocaat aan de voorwaarden van een lease of een correcte Thaise bedrijfsconstructie, en vermijd nominee-constructies. Een duidelijke aktecontrole en inmeting beschermen u in een gebied waar onafgemaakte projecten en optimistische marketing nieuwe kopers kunnen verwarren.",
+      "ThaiPlot toont grond in en rond Black Mountain, zodat u grootte, type akte en ligging kunt bekijken voordat u de verkoper benadert. Hieronder ziet u het actuele aanbod rond Black Mountain, of ga door naar de volledige marktplaats voor Hua Hin en heel Thailand.",
+      "Vergelijkt u prestigieuze percelen in het binnenland met grond bij het strand verder naar het zuiden, gebruik het aanbod in Black Mountain dan als maatstaf voor de kwaliteit van voorzieningen en de vraagprijzen in het hogere woonsegment van Hua Hin."
     ],
     "listingsHeading": "Huidig aanbod bij Black Mountain",
     "empty": "Er staan nu geen Black Mountain-listings live. Bekijk alle listings of kom later terug.",
@@ -2679,7 +2682,7 @@
     "disclaimer": "General information only — cultural norms evolve and vary by region, age and individual. This guide reflects general patterns, not universal rules. ThaiPlot is a property marketplace."
   },
   "newsPage": {
-    "metaTitle": "Thailand News — Property, expat & visa updates | ThaiPlot",
+    "metaTitle": "Thailand nieuws — vastgoed, expats & visum | ThaiPlot",
     "metaDescription": "Dagelijks Thailand-nieuws voor expats en vastgoedkopers — Bangkok Post, The Thaiger en meer."
   },
   "infoRetirementRanking": {

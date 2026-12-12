@@ -112,7 +112,10 @@
       "islands": "Thai islands",
       "culture": "Thai culture",
       "news": "News",
-      "retirementRanking": "Retirement ranking 2026"
+      "retirementRanking": "Retirement ranking 2026",
+      "landPrices": "Hua Hin land prices",
+      "soi112Plan": "Soi 112 development plan",
+      "listingDetail": "Listing"
     }
   },
   "homepage": {
@@ -782,7 +785,7 @@
       "title": "Why expats choose Hua Hin",
       "paras": [
         "Expats value Hua Hin for healthcare, walkable town energy without mega-city intensity, golf lifestyle and a large international community.",
-        "Many combine a Hua Hin base with trips to Bangkok (roughly 3–4 hours by car/train) while keeping a quieter home environment."
+        "Many combine a Hua Hin base with trips to Bangkok (roughly 2.5–3 hours by car, 3.5–4 by train) while keeping a quieter home environment."
       ]
     },
     "outlook": {

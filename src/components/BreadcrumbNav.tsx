@@ -6,8 +6,6 @@ import { Link, usePathname } from '@/i18n/navigation'
 import { useScrolledHeader } from '@/hooks/useScrolledHeader'
 import LanguageSwitcher from '@/components/LanguageSwitcher'
 import BrandHomeLink from '@/components/BrandHomeLink'
-import WaiairNavPill from '@/components/WaiairNavPill'
-import NewsNavPill from '@/components/NewsNavPill'
 import { GUIDE_LINKS, isExternalGuideLink, resolveExternalGuideHref } from '@/content/guide-links'
 
 const INFO_PAGES: Record<string, string> = {
@@ -64,8 +62,16 @@ function buildCrumbs(pathname: string) {
     }
     return crumbs
   }
+  if (section === 'hua-hin-land-prices') {
+    crumbs.push({ labelKey: 'pages.landPrices' })
+    return crumbs
+  }
+  if (section === 'hua-hin-soi-112-land-development-plan') {
+    crumbs.push({ labelKey: 'pages.soi112Plan' })
+    return crumbs
+  }
   if (section === 'news') {
-    // Current page is shown via the green NewsNavPill — skip breadcrumb duplicate
+    crumbs.push({ labelKey: 'pages.news' })
     return crumbs
   }
   if (section === 'list-property') {
@@ -200,9 +206,6 @@ export default function BreadcrumbNav({ className = '' }: { className?: string }
             ) : null}
 
             <LanguageSwitcher variant="solid" className="flex-shrink-0" />
-
-            <NewsNavPill />
-            <WaiairNavPill />
 
             <div ref={guideRef} className="relative">
               <button

@@ -11,8 +11,15 @@ import {
   listingPhotosFromColumns,
 } from '@/lib/listing-ui'
 import { getListing, listingPublicPath } from '@/lib/listings'
-import { absoluteAssetUrl, localizedPath, SITE_URL } from '@/lib/seo'
+import { absoluteAssetUrl, hreflangLanguages, localizedPath, SITE_URL } from '@/lib/seo'
 import { routing } from '@/i18n/routing'
+import { PLAN_PATH_THAIPLOT, planLang } from '@/content/soi112-plan'
+
+const PLAN_TEASER = {
+  en: { eyebrow: 'Development plan', title: '7 ways to use this plot — with worked numbers' },
+  nl: { eyebrow: 'Ontwikkelplan', title: '7 manieren om dit perceel te gebruiken — met rekenvoorbeelden' },
+  de: { eyebrow: 'Entwicklungsplan', title: '7 Nutzungsmöglichkeiten für dieses Grundstück — mit Rechenbeispielen' },
+} as const
 
 export const dynamic = 'force-dynamic'
 
@@ -58,13 +65,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     listing.description?.trim().slice(0, 155) ||
     `Land for sale in ${location}, Thailand.`
   const path = listingPublicPath(listing)
-  const canonical = localizedPath(params.locale, path)
+  // Listing text is English (entered by the seller): the English URL is canonical.
+  const canonical = localizedPath(routing.defaultLocale, path)
   const image = listingOgImage(listing)
 
-  const languages: Record<string, string> = {}
-  for (const loc of routing.locales) {
-    languages[loc] = localizedPath(loc, path)
-  }
+  const languages = hreflangLanguages(path, null)
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -126,6 +131,20 @@ export default async function ListingDetailPage({ params }: Props) {
             {listing.size ? ` — ${listing.size}` : ''}
           </h1>
           <ListingCard listing={listing} />
+          {/soi\s*112/i.test(`${listing.location ?? ''} ${listing.description ?? ''}`) ? (
+            <Link
+              href={PLAN_PATH_THAIPLOT}
+              className="group mt-6 flex items-center justify-between gap-4 rounded-2xl bg-[#1A2744] px-6 py-5 text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(26,39,68,0.35)]"
+            >
+              <span>
+                <span className="block text-xs uppercase tracking-[0.18em] text-[#C8973A] font-semibold">
+                  {PLAN_TEASER[planLang(params.locale)].eyebrow}
+                </span>
+                <span className="block text-lg font-semibold mt-1">{PLAN_TEASER[planLang(params.locale)].title}</span>
+              </span>
+              <span className="text-2xl text-[#C8973A] transition-transform group-hover:translate-x-1" aria-hidden>→</span>
+            </Link>
+          ) : null}
         </div>
       </section>
 

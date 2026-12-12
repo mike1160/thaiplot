@@ -563,3 +563,6 @@ export const KOH_SAMUI_CONTENT: RegionPageContent = {
   ],
 }
 
+
+/** Locales (besides English) that have their own translated region content, by path. */
+export const REGION_TRANSLATED_LOCALES: Record<string, string[]> = {}

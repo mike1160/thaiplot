@@ -8,7 +8,8 @@ import ConsentAnalytics from '@/components/ConsentAnalytics'
 import ExitIntentPopup from '@/components/ExitIntentPopup'
 import HtmlLang from '@/components/HtmlLang'
 import { routing } from '@/i18n/routing'
-import { localizedPath, SITE_URL } from '@/lib/seo'
+import { hreflangLanguages, localizedPath, SITE_URL } from '@/lib/seo'
+import { robotsFor } from '@/lib/indexing'
 
 type Props = {
   children: React.ReactNode
@@ -28,10 +29,7 @@ export async function generateMetadata({
   const title = t('title')
   const description = t('description')
   const canonical = localizedPath(params.locale, '/')
-  const languages: Record<string, string> = {}
-  for (const loc of routing.locales) {
-    languages[loc] = localizedPath(loc, '/')
-  }
+  const languages = hreflangLanguages('/', ['Metadata', 'homepage'])
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -63,17 +61,7 @@ export async function generateMetadata({
       title,
       description,
     },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        'max-image-preview': 'large',
-        'max-snippet': -1,
-        'max-video-preview': -1,
-      },
-    },
+    robots: robotsFor(params.locale),
   }
 }
 
